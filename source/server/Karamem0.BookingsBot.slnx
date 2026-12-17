@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Karamem0.BookingsBot.Test/Karamem0.BookingsBot.Test.csproj" />
+  <Project Path="Karamem0.BookingsBot.Web/Karamem0.BookingsBot.Web.csproj" />
+</Solution>
